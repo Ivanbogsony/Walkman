@@ -1,0 +1,1 @@
+Anyway, this is my music player; development will start soon (I’ve run out of my Codex limits). It’s going to be a player for PC, consoles, Linux, and mobile—kind of like my favorite Sony one.
