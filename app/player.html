@@ -1,0 +1,16 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; media-src file:; img-src 'self' data:"><title>Walkman</title><link rel="stylesheet" href="style.css">
+<body><main>
+<section>
+<canvas id="wave" aria-hidden="true"></canvas>
+<header><b class="brand">WALKMAN</b><div id="themes" aria-label="Оформление"><button title="Xperia" data-theme="blue"></button><button title="Графит" data-theme="black"></button><button title="Золото" data-theme="gold"></button></div><button id="panel" title="Показать или скрыть очередь" data-i="list"></button></header>
+<div id="stage"><div id="cover"><div class="disc"><div class="hub"></div></div><img id="photo" hidden alt="Обложка альбома"></div></div>
+<div class="details"><div id="status">DIGITAL MUSIC PLAYER</div><div id="title">Walkman</div><div id="artist">Выберите трек для воспроизведения</div><button id="heart" data-i="heart" title="Добавить в избранное"></button></div>
+<div class="timeline"><input type="range" id="seek" value="0" max="1000" aria-label="Позиция"><time id="now">00:00</time><canvas id="meter" width="256" height="100"></canvas><time id="end">00:00</time></div>
+<div class="keys"><button id="shuffle" title="Вразброс" data-i="shuffle"></button><button id="prev" title="Предыдущий" data-i="prev"></button><button id="play" title="Старт / пауза · Пробел" data-i="play"></button><button id="next" title="Следующий" data-i="next"></button><button id="repeat" title="Повтор" data-i="repeat"></button></div>
+<div class="tools"><button id="stop" title="Стоп" data-i="stop"></button><button id="mute" title="Выключить звук" data-i="sound"></button><input id="vol" type="range" min="0" max="100" value="70" aria-label="Громкость"><output id="level">70</output><button id="eq" title="Эквалайзер" data-i="eq">EQ</button></div>
+</section>
+<aside><nav><button id="queue" class="selected">Очередь</button><button id="fav">Избранное</button><small id="count">0</small><button id="back" data-i="x" title="К плееру"></button></nav>
+<div class="actions"><button id="files" data-i="add">Файлы</button><button id="folder" data-i="folder">Папка</button></div>
+<input id="search" type="search" placeholder="Поиск по названию или исполнителю" aria-label="Поиск">
+<div id="list"></div><footer><span id="sum">00:00</span><button id="clear">Очистить очередь</button></footer></aside>
+</main><dialog><nav>Эквалайзер<button id="closeEQ" data-i="x" title="Закрыть"></button></nav><div id="bands"></div><div id="presets"></div></dialog><div id="toast" role="status"></div><audio></audio><script src="design.js"></script><script src="ui.js"></script></body></html>

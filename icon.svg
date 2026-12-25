@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<defs>
+<linearGradient id="sky" x2=".35" y2="1"><stop stop-color="#364975"/><stop offset="1" stop-color="#080b1b"/></linearGradient>
+<linearGradient id="metal" x2=".22" y2="1"><stop stop-color="#fff"/><stop offset=".54" stop-color="#d8eafa"/><stop offset="1" stop-color="#8294b7"/></linearGradient>
+<linearGradient id="wave"><stop stop-color="#6e52ee"/><stop offset=".52" stop-color="#4beaff"/><stop offset="1" stop-color="#eb62ff"/></linearGradient>
+</defs>
+<rect x="4" y="4" width="248" height="248" rx="56" fill="url(#sky)" stroke="#66799b" stroke-width="4"/>
+<path d="M5 159 Q95 237 251 46 Q119 245 5 159" fill="url(#wave)"/>
+<path d="M5 205 Q124 116 251 118 Q125 140 5 205" fill="#739efc" opacity=".8"/>
+<path d="M91 80L185 55V157C185 190 130 200 130 169C130 150 153 141 167 144V94L109 110V178C109 211 54 220 54 190C54 173 74 163 91 165Z" fill="url(#metal)" stroke="#101c33" stroke-width="2"/>
+</svg>
